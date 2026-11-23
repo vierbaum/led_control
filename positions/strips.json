@@ -1,0 +1,14 @@
+{
+  "strips" : [
+    {
+      "positions_csv" : "s1.csv",
+      "gpio_pin" : 19,
+      "led_type" : "ws2812b"
+    },
+    {
+      "positions_csv" : "s0.csv",
+      "gpio_pin" : 18,
+      "led_type" : "sk6812"
+    }
+  ]
+}
